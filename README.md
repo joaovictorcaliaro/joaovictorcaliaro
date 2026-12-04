@@ -29,23 +29,6 @@
   <img src="https://streak-stats.demolab.com?user=joaovictorcaliaro&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-### 🐍 A cobrinha comendo meus commits
-
-<p align="center">
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/joaovictorcaliaro/joaovictorcaliaro/output/snake.svg" />
-</p>
-
----
-
-### 🏆 Troféus
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=joaovictorcaliaro&theme=tokyonight&no-frame=true&column=7&margin-w=10" />
-</p>
-
----
 
 ### 📫 Contato
 
